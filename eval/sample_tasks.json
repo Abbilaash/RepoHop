@@ -1,0 +1,12 @@
+[
+  {
+    "query": "dirty file sync hash",
+    "budget": 2500,
+    "expected": ["sync.py", "hasher.py", "builder.py"]
+  },
+  {
+    "query": "verify_token",
+    "budget": 2000,
+    "expected": ["service.py", "test_service.py", "routes.py"]
+  }
+]
