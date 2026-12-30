@@ -1,0 +1,1647 @@
+{
+  "meta": {
+    "python": "3.11.9",
+    "node": "v24.16.0 (measured via node --version)",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "repohop": "0.1.0",
+    "tree_sitter": "0.25.2",
+    "repo": "react_testing (BrewHub coffee shop frontend)",
+    "token_estimator": "repohop.pack.tokens.estimate_tokens: regex word/punct count x 1.15"
+  },
+  "index": {
+    "elapsed_ms": 8654.18,
+    "builder_reported_ms": 8641.08,
+    "files_indexed": 30,
+    "nodes": 96,
+    "edges": 138,
+    "node_types": {
+      "APIEndpoint": 2,
+      "EnvVar": 4,
+      "File": 23,
+      "Function": 36,
+      "Interface": 8,
+      "Module": 23
+    },
+    "provenance": {
+      "explicit_ast": 136,
+      "inferred_adapter": 2
+    },
+    "parse_status": {
+      "ok": 25,
+      "skipped": 5
+    },
+    "db_bytes": 249856,
+    "loc_source_files": 1093,
+    "source_file_count": 24
+  },
+  "token_baseline": {
+    "T_repo": 9882,
+    "T_baseline_per_task": {
+      "exact-applydiscount": 1341,
+      "exact-usemenufilter": 877,
+      "nl-surcharges": 1355,
+      "nl-api-base-url": 601,
+      "nl-cart-coupon-tax": 1795,
+      "multi-expired-coupon": 2231,
+      "multi-oat-milk": 2105,
+      "multi-free-delivery": 1795,
+      "multi-out-of-stock": 1535,
+      "refactor-formatprice": 1798,
+      "refactor-ordersummary": 1265,
+      "xbound-orders-env": 639
+    }
+  },
+  "metric_rows": [
+    {
+      "task_id": "exact-applydiscount",
+      "category": "exact",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1176,
+      "f1_sym": 0.2105,
+      "recall_file": 0.5,
+      "precision_file": 0.25,
+      "f1_file": 0.3333,
+      "mrr": 1.0,
+      "tokens_used": 359,
+      "t_baseline": 1341,
+      "compression_vs_baseline": 3.74,
+      "compression_vs_repo": 27.53,
+      "savings_vs_baseline_pct": 73.23,
+      "savings_vs_repo_pct": 96.37,
+      "pack_ms": 416.39,
+      "n_returned_symbols": 17,
+      "n_returned_files": 4,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        1,
+        7,
+        9
+      ]
+    },
+    {
+      "task_id": "exact-usemenufilter",
+      "category": "exact",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0541,
+      "f1_sym": 0.1026,
+      "recall_file": 1.0,
+      "precision_file": 0.1667,
+      "f1_file": 0.2857,
+      "mrr": 0.25,
+      "tokens_used": 379,
+      "t_baseline": 877,
+      "compression_vs_baseline": 2.31,
+      "compression_vs_repo": 26.07,
+      "savings_vs_baseline_pct": 56.78,
+      "savings_vs_repo_pct": 96.16,
+      "pack_ms": 358.81,
+      "n_returned_symbols": 37,
+      "n_returned_files": 12,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        6,
+        26
+      ]
+    },
+    {
+      "task_id": "nl-surcharges",
+      "category": "natural-language",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0526,
+      "f1_sym": 0.1,
+      "recall_file": 0.6667,
+      "precision_file": 0.2,
+      "f1_file": 0.3077,
+      "mrr": 0.5,
+      "tokens_used": 302,
+      "t_baseline": 1355,
+      "compression_vs_baseline": 4.49,
+      "compression_vs_repo": 32.72,
+      "savings_vs_baseline_pct": 77.71,
+      "savings_vs_repo_pct": 96.94,
+      "pack_ms": 237.48,
+      "n_returned_symbols": 38,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 1,
+      "tier_counts": [
+        0,
+        5,
+        28
+      ]
+    },
+    {
+      "task_id": "nl-api-base-url",
+      "category": "natural-language",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0741,
+      "f1_sym": 0.1379,
+      "recall_file": 0.3333,
+      "precision_file": 0.1,
+      "f1_file": 0.1538,
+      "mrr": 0.125,
+      "tokens_used": 265,
+      "t_baseline": 601,
+      "compression_vs_baseline": 2.27,
+      "compression_vs_repo": 37.29,
+      "savings_vs_baseline_pct": 55.91,
+      "savings_vs_repo_pct": 97.32,
+      "pack_ms": 183.39,
+      "n_returned_symbols": 27,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        8,
+        17
+      ]
+    },
+    {
+      "task_id": "nl-cart-coupon-tax",
+      "category": "natural-language",
+      "budget": 1000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1111,
+      "f1_sym": 0.2,
+      "recall_file": 0.6667,
+      "precision_file": 0.25,
+      "f1_file": 0.3636,
+      "mrr": 0.1111,
+      "tokens_used": 347,
+      "t_baseline": 1795,
+      "compression_vs_baseline": 5.17,
+      "compression_vs_repo": 28.48,
+      "savings_vs_baseline_pct": 80.67,
+      "savings_vs_repo_pct": 96.49,
+      "pack_ms": 177.57,
+      "n_returned_symbols": 27,
+      "n_returned_files": 8,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        10,
+        13
+      ]
+    },
+    {
+      "task_id": "multi-expired-coupon",
+      "category": "multi-file",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1143,
+      "f1_sym": 0.2051,
+      "recall_file": 0.6667,
+      "precision_file": 0.2,
+      "f1_file": 0.3077,
+      "mrr": 0.5,
+      "tokens_used": 365,
+      "t_baseline": 2231,
+      "compression_vs_baseline": 6.11,
+      "compression_vs_repo": 27.07,
+      "savings_vs_baseline_pct": 83.64,
+      "savings_vs_repo_pct": 96.31,
+      "pack_ms": 185.52,
+      "n_returned_symbols": 35,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 1,
+      "tier_counts": [
+        0,
+        6,
+        25
+      ]
+    },
+    {
+      "task_id": "multi-oat-milk",
+      "category": "multi-file",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1111,
+      "f1_sym": 0.2,
+      "recall_file": 0.75,
+      "precision_file": 0.3333,
+      "f1_file": 0.4615,
+      "mrr": 0.5,
+      "tokens_used": 223,
+      "t_baseline": 2105,
+      "compression_vs_baseline": 9.44,
+      "compression_vs_repo": 44.31,
+      "savings_vs_baseline_pct": 89.41,
+      "savings_vs_repo_pct": 97.74,
+      "pack_ms": 188.22,
+      "n_returned_symbols": 27,
+      "n_returned_files": 9,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        3,
+        20
+      ]
+    },
+    {
+      "task_id": "multi-free-delivery",
+      "category": "multi-file",
+      "budget": 1000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0588,
+      "f1_sym": 0.1111,
+      "recall_file": 1.0,
+      "precision_file": 0.3,
+      "f1_file": 0.4615,
+      "mrr": 0.1,
+      "tokens_used": 397,
+      "t_baseline": 1795,
+      "compression_vs_baseline": 4.52,
+      "compression_vs_repo": 24.89,
+      "savings_vs_baseline_pct": 77.88,
+      "savings_vs_repo_pct": 95.98,
+      "pack_ms": 169.69,
+      "n_returned_symbols": 34,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        10,
+        20
+      ]
+    },
+    {
+      "task_id": "multi-out-of-stock",
+      "category": "multi-file",
+      "budget": 1000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0732,
+      "f1_sym": 0.1364,
+      "recall_file": 1.0,
+      "precision_file": 0.25,
+      "f1_file": 0.4,
+      "mrr": 0.0909,
+      "tokens_used": 327,
+      "t_baseline": 1535,
+      "compression_vs_baseline": 4.69,
+      "compression_vs_repo": 30.22,
+      "savings_vs_baseline_pct": 78.7,
+      "savings_vs_repo_pct": 96.69,
+      "pack_ms": 192.59,
+      "n_returned_symbols": 41,
+      "n_returned_files": 12,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        9,
+        25
+      ]
+    },
+    {
+      "task_id": "refactor-formatprice",
+      "category": "refactor",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0952,
+      "f1_sym": 0.1739,
+      "recall_file": 0.75,
+      "precision_file": 0.2308,
+      "f1_file": 0.3529,
+      "mrr": 0.5,
+      "tokens_used": 298,
+      "t_baseline": 1798,
+      "compression_vs_baseline": 6.03,
+      "compression_vs_repo": 33.16,
+      "savings_vs_baseline_pct": 83.43,
+      "savings_vs_repo_pct": 96.98,
+      "pack_ms": 214.0,
+      "n_returned_symbols": 42,
+      "n_returned_files": 13,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        3,
+        31
+      ]
+    },
+    {
+      "task_id": "refactor-ordersummary",
+      "category": "refactor",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0882,
+      "f1_sym": 0.1622,
+      "recall_file": 1.0,
+      "precision_file": 0.3,
+      "f1_file": 0.4615,
+      "mrr": 0.5,
+      "tokens_used": 324,
+      "t_baseline": 1265,
+      "compression_vs_baseline": 3.9,
+      "compression_vs_repo": 30.5,
+      "savings_vs_baseline_pct": 74.39,
+      "savings_vs_repo_pct": 96.72,
+      "pack_ms": 181.32,
+      "n_returned_symbols": 34,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        8,
+        24
+      ]
+    },
+    {
+      "task_id": "xbound-orders-env",
+      "category": "cross-boundary",
+      "budget": 1000,
+      "confidence": "high",
+      "recall_sym": 0.8,
+      "precision_sym": 0.093,
+      "f1_sym": 0.1667,
+      "recall_file": 0.6667,
+      "precision_file": 0.1538,
+      "f1_file": 0.25,
+      "mrr": 0.25,
+      "tokens_used": 255,
+      "t_baseline": 639,
+      "compression_vs_baseline": 2.51,
+      "compression_vs_repo": 38.75,
+      "savings_vs_baseline_pct": 60.09,
+      "savings_vs_repo_pct": 97.42,
+      "pack_ms": 210.63,
+      "n_returned_symbols": 43,
+      "n_returned_files": 13,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        4,
+        32
+      ]
+    },
+    {
+      "task_id": "exact-applydiscount",
+      "category": "exact",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1176,
+      "f1_sym": 0.2105,
+      "recall_file": 0.5,
+      "precision_file": 0.25,
+      "f1_file": 0.3333,
+      "mrr": 1.0,
+      "tokens_used": 359,
+      "t_baseline": 1341,
+      "compression_vs_baseline": 3.74,
+      "compression_vs_repo": 27.53,
+      "savings_vs_baseline_pct": 73.23,
+      "savings_vs_repo_pct": 96.37,
+      "pack_ms": 136.34,
+      "n_returned_symbols": 17,
+      "n_returned_files": 4,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        1,
+        7,
+        9
+      ]
+    },
+    {
+      "task_id": "exact-usemenufilter",
+      "category": "exact",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0541,
+      "f1_sym": 0.1026,
+      "recall_file": 1.0,
+      "precision_file": 0.1667,
+      "f1_file": 0.2857,
+      "mrr": 0.25,
+      "tokens_used": 379,
+      "t_baseline": 877,
+      "compression_vs_baseline": 2.31,
+      "compression_vs_repo": 26.07,
+      "savings_vs_baseline_pct": 56.78,
+      "savings_vs_repo_pct": 96.16,
+      "pack_ms": 173.31,
+      "n_returned_symbols": 37,
+      "n_returned_files": 12,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        6,
+        26
+      ]
+    },
+    {
+      "task_id": "nl-surcharges",
+      "category": "natural-language",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0526,
+      "f1_sym": 0.1,
+      "recall_file": 0.6667,
+      "precision_file": 0.2,
+      "f1_file": 0.3077,
+      "mrr": 0.5,
+      "tokens_used": 302,
+      "t_baseline": 1355,
+      "compression_vs_baseline": 4.49,
+      "compression_vs_repo": 32.72,
+      "savings_vs_baseline_pct": 77.71,
+      "savings_vs_repo_pct": 96.94,
+      "pack_ms": 182.23,
+      "n_returned_symbols": 38,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 1,
+      "tier_counts": [
+        0,
+        5,
+        28
+      ]
+    },
+    {
+      "task_id": "nl-api-base-url",
+      "category": "natural-language",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0741,
+      "f1_sym": 0.1379,
+      "recall_file": 0.3333,
+      "precision_file": 0.1,
+      "f1_file": 0.1538,
+      "mrr": 0.125,
+      "tokens_used": 265,
+      "t_baseline": 601,
+      "compression_vs_baseline": 2.27,
+      "compression_vs_repo": 37.29,
+      "savings_vs_baseline_pct": 55.91,
+      "savings_vs_repo_pct": 97.32,
+      "pack_ms": 148.86,
+      "n_returned_symbols": 27,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        8,
+        17
+      ]
+    },
+    {
+      "task_id": "nl-cart-coupon-tax",
+      "category": "natural-language",
+      "budget": 2000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1111,
+      "f1_sym": 0.2,
+      "recall_file": 0.6667,
+      "precision_file": 0.25,
+      "f1_file": 0.3636,
+      "mrr": 0.1111,
+      "tokens_used": 347,
+      "t_baseline": 1795,
+      "compression_vs_baseline": 5.17,
+      "compression_vs_repo": 28.48,
+      "savings_vs_baseline_pct": 80.67,
+      "savings_vs_repo_pct": 96.49,
+      "pack_ms": 154.97,
+      "n_returned_symbols": 27,
+      "n_returned_files": 8,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        10,
+        13
+      ]
+    },
+    {
+      "task_id": "multi-expired-coupon",
+      "category": "multi-file",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1143,
+      "f1_sym": 0.2051,
+      "recall_file": 0.6667,
+      "precision_file": 0.2,
+      "f1_file": 0.3077,
+      "mrr": 0.5,
+      "tokens_used": 365,
+      "t_baseline": 2231,
+      "compression_vs_baseline": 6.11,
+      "compression_vs_repo": 27.07,
+      "savings_vs_baseline_pct": 83.64,
+      "savings_vs_repo_pct": 96.31,
+      "pack_ms": 154.34,
+      "n_returned_symbols": 35,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 1,
+      "tier_counts": [
+        0,
+        6,
+        25
+      ]
+    },
+    {
+      "task_id": "multi-oat-milk",
+      "category": "multi-file",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1111,
+      "f1_sym": 0.2,
+      "recall_file": 0.75,
+      "precision_file": 0.3333,
+      "f1_file": 0.4615,
+      "mrr": 0.5,
+      "tokens_used": 223,
+      "t_baseline": 2105,
+      "compression_vs_baseline": 9.44,
+      "compression_vs_repo": 44.31,
+      "savings_vs_baseline_pct": 89.41,
+      "savings_vs_repo_pct": 97.74,
+      "pack_ms": 136.28,
+      "n_returned_symbols": 27,
+      "n_returned_files": 9,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        3,
+        20
+      ]
+    },
+    {
+      "task_id": "multi-free-delivery",
+      "category": "multi-file",
+      "budget": 2000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0588,
+      "f1_sym": 0.1111,
+      "recall_file": 1.0,
+      "precision_file": 0.3,
+      "f1_file": 0.4615,
+      "mrr": 0.1,
+      "tokens_used": 397,
+      "t_baseline": 1795,
+      "compression_vs_baseline": 4.52,
+      "compression_vs_repo": 24.89,
+      "savings_vs_baseline_pct": 77.88,
+      "savings_vs_repo_pct": 95.98,
+      "pack_ms": 131.99,
+      "n_returned_symbols": 34,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        10,
+        20
+      ]
+    },
+    {
+      "task_id": "multi-out-of-stock",
+      "category": "multi-file",
+      "budget": 2000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0732,
+      "f1_sym": 0.1364,
+      "recall_file": 1.0,
+      "precision_file": 0.25,
+      "f1_file": 0.4,
+      "mrr": 0.0909,
+      "tokens_used": 327,
+      "t_baseline": 1535,
+      "compression_vs_baseline": 4.69,
+      "compression_vs_repo": 30.22,
+      "savings_vs_baseline_pct": 78.7,
+      "savings_vs_repo_pct": 96.69,
+      "pack_ms": 140.63,
+      "n_returned_symbols": 41,
+      "n_returned_files": 12,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        9,
+        25
+      ]
+    },
+    {
+      "task_id": "refactor-formatprice",
+      "category": "refactor",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0952,
+      "f1_sym": 0.1739,
+      "recall_file": 0.75,
+      "precision_file": 0.2308,
+      "f1_file": 0.3529,
+      "mrr": 0.5,
+      "tokens_used": 298,
+      "t_baseline": 1798,
+      "compression_vs_baseline": 6.03,
+      "compression_vs_repo": 33.16,
+      "savings_vs_baseline_pct": 83.43,
+      "savings_vs_repo_pct": 96.98,
+      "pack_ms": 136.8,
+      "n_returned_symbols": 42,
+      "n_returned_files": 13,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        3,
+        31
+      ]
+    },
+    {
+      "task_id": "refactor-ordersummary",
+      "category": "refactor",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0882,
+      "f1_sym": 0.1622,
+      "recall_file": 1.0,
+      "precision_file": 0.3,
+      "f1_file": 0.4615,
+      "mrr": 0.5,
+      "tokens_used": 324,
+      "t_baseline": 1265,
+      "compression_vs_baseline": 3.9,
+      "compression_vs_repo": 30.5,
+      "savings_vs_baseline_pct": 74.39,
+      "savings_vs_repo_pct": 96.72,
+      "pack_ms": 121.14,
+      "n_returned_symbols": 34,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        8,
+        24
+      ]
+    },
+    {
+      "task_id": "xbound-orders-env",
+      "category": "cross-boundary",
+      "budget": 2000,
+      "confidence": "high",
+      "recall_sym": 0.8,
+      "precision_sym": 0.093,
+      "f1_sym": 0.1667,
+      "recall_file": 0.6667,
+      "precision_file": 0.1538,
+      "f1_file": 0.25,
+      "mrr": 0.25,
+      "tokens_used": 255,
+      "t_baseline": 639,
+      "compression_vs_baseline": 2.51,
+      "compression_vs_repo": 38.75,
+      "savings_vs_baseline_pct": 60.09,
+      "savings_vs_repo_pct": 97.42,
+      "pack_ms": 143.07,
+      "n_returned_symbols": 43,
+      "n_returned_files": 13,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        4,
+        32
+      ]
+    },
+    {
+      "task_id": "exact-applydiscount",
+      "category": "exact",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1176,
+      "f1_sym": 0.2105,
+      "recall_file": 0.5,
+      "precision_file": 0.25,
+      "f1_file": 0.3333,
+      "mrr": 1.0,
+      "tokens_used": 359,
+      "t_baseline": 1341,
+      "compression_vs_baseline": 3.74,
+      "compression_vs_repo": 27.53,
+      "savings_vs_baseline_pct": 73.23,
+      "savings_vs_repo_pct": 96.37,
+      "pack_ms": 93.14,
+      "n_returned_symbols": 17,
+      "n_returned_files": 4,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        1,
+        7,
+        9
+      ]
+    },
+    {
+      "task_id": "exact-usemenufilter",
+      "category": "exact",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0541,
+      "f1_sym": 0.1026,
+      "recall_file": 1.0,
+      "precision_file": 0.1667,
+      "f1_file": 0.2857,
+      "mrr": 0.25,
+      "tokens_used": 379,
+      "t_baseline": 877,
+      "compression_vs_baseline": 2.31,
+      "compression_vs_repo": 26.07,
+      "savings_vs_baseline_pct": 56.78,
+      "savings_vs_repo_pct": 96.16,
+      "pack_ms": 123.84,
+      "n_returned_symbols": 37,
+      "n_returned_files": 12,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        6,
+        26
+      ]
+    },
+    {
+      "task_id": "nl-surcharges",
+      "category": "natural-language",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0526,
+      "f1_sym": 0.1,
+      "recall_file": 0.6667,
+      "precision_file": 0.2,
+      "f1_file": 0.3077,
+      "mrr": 0.5,
+      "tokens_used": 302,
+      "t_baseline": 1355,
+      "compression_vs_baseline": 4.49,
+      "compression_vs_repo": 32.72,
+      "savings_vs_baseline_pct": 77.71,
+      "savings_vs_repo_pct": 96.94,
+      "pack_ms": 131.59,
+      "n_returned_symbols": 38,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 1,
+      "tier_counts": [
+        0,
+        5,
+        28
+      ]
+    },
+    {
+      "task_id": "nl-api-base-url",
+      "category": "natural-language",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0741,
+      "f1_sym": 0.1379,
+      "recall_file": 0.3333,
+      "precision_file": 0.1,
+      "f1_file": 0.1538,
+      "mrr": 0.125,
+      "tokens_used": 265,
+      "t_baseline": 601,
+      "compression_vs_baseline": 2.27,
+      "compression_vs_repo": 37.29,
+      "savings_vs_baseline_pct": 55.91,
+      "savings_vs_repo_pct": 97.32,
+      "pack_ms": 110.92,
+      "n_returned_symbols": 27,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        8,
+        17
+      ]
+    },
+    {
+      "task_id": "nl-cart-coupon-tax",
+      "category": "natural-language",
+      "budget": 4000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1111,
+      "f1_sym": 0.2,
+      "recall_file": 0.6667,
+      "precision_file": 0.25,
+      "f1_file": 0.3636,
+      "mrr": 0.1111,
+      "tokens_used": 347,
+      "t_baseline": 1795,
+      "compression_vs_baseline": 5.17,
+      "compression_vs_repo": 28.48,
+      "savings_vs_baseline_pct": 80.67,
+      "savings_vs_repo_pct": 96.49,
+      "pack_ms": 107.61,
+      "n_returned_symbols": 27,
+      "n_returned_files": 8,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        10,
+        13
+      ]
+    },
+    {
+      "task_id": "multi-expired-coupon",
+      "category": "multi-file",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1143,
+      "f1_sym": 0.2051,
+      "recall_file": 0.6667,
+      "precision_file": 0.2,
+      "f1_file": 0.3077,
+      "mrr": 0.5,
+      "tokens_used": 365,
+      "t_baseline": 2231,
+      "compression_vs_baseline": 6.11,
+      "compression_vs_repo": 27.07,
+      "savings_vs_baseline_pct": 83.64,
+      "savings_vs_repo_pct": 96.31,
+      "pack_ms": 129.1,
+      "n_returned_symbols": 35,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 1,
+      "tier_counts": [
+        0,
+        6,
+        25
+      ]
+    },
+    {
+      "task_id": "multi-oat-milk",
+      "category": "multi-file",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.1111,
+      "f1_sym": 0.2,
+      "recall_file": 0.75,
+      "precision_file": 0.3333,
+      "f1_file": 0.4615,
+      "mrr": 0.5,
+      "tokens_used": 223,
+      "t_baseline": 2105,
+      "compression_vs_baseline": 9.44,
+      "compression_vs_repo": 44.31,
+      "savings_vs_baseline_pct": 89.41,
+      "savings_vs_repo_pct": 97.74,
+      "pack_ms": 118.35,
+      "n_returned_symbols": 27,
+      "n_returned_files": 9,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        3,
+        20
+      ]
+    },
+    {
+      "task_id": "multi-free-delivery",
+      "category": "multi-file",
+      "budget": 4000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0588,
+      "f1_sym": 0.1111,
+      "recall_file": 1.0,
+      "precision_file": 0.3,
+      "f1_file": 0.4615,
+      "mrr": 0.1,
+      "tokens_used": 397,
+      "t_baseline": 1795,
+      "compression_vs_baseline": 4.52,
+      "compression_vs_repo": 24.89,
+      "savings_vs_baseline_pct": 77.88,
+      "savings_vs_repo_pct": 95.98,
+      "pack_ms": 115.54,
+      "n_returned_symbols": 34,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        10,
+        20
+      ]
+    },
+    {
+      "task_id": "multi-out-of-stock",
+      "category": "multi-file",
+      "budget": 4000,
+      "confidence": "medium",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0732,
+      "f1_sym": 0.1364,
+      "recall_file": 1.0,
+      "precision_file": 0.25,
+      "f1_file": 0.4,
+      "mrr": 0.0909,
+      "tokens_used": 327,
+      "t_baseline": 1535,
+      "compression_vs_baseline": 4.69,
+      "compression_vs_repo": 30.22,
+      "savings_vs_baseline_pct": 78.7,
+      "savings_vs_repo_pct": 96.69,
+      "pack_ms": 132.52,
+      "n_returned_symbols": 41,
+      "n_returned_files": 12,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        9,
+        25
+      ]
+    },
+    {
+      "task_id": "refactor-formatprice",
+      "category": "refactor",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0952,
+      "f1_sym": 0.1739,
+      "recall_file": 0.75,
+      "precision_file": 0.2308,
+      "f1_file": 0.3529,
+      "mrr": 0.5,
+      "tokens_used": 298,
+      "t_baseline": 1798,
+      "compression_vs_baseline": 6.03,
+      "compression_vs_repo": 33.16,
+      "savings_vs_baseline_pct": 83.43,
+      "savings_vs_repo_pct": 96.98,
+      "pack_ms": 136.08,
+      "n_returned_symbols": 42,
+      "n_returned_files": 13,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        3,
+        31
+      ]
+    },
+    {
+      "task_id": "refactor-ordersummary",
+      "category": "refactor",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 1.0,
+      "precision_sym": 0.0882,
+      "f1_sym": 0.1622,
+      "recall_file": 1.0,
+      "precision_file": 0.3,
+      "f1_file": 0.4615,
+      "mrr": 0.5,
+      "tokens_used": 324,
+      "t_baseline": 1265,
+      "compression_vs_baseline": 3.9,
+      "compression_vs_repo": 30.5,
+      "savings_vs_baseline_pct": 74.39,
+      "savings_vs_repo_pct": 96.72,
+      "pack_ms": 125.26,
+      "n_returned_symbols": 34,
+      "n_returned_files": 10,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        8,
+        24
+      ]
+    },
+    {
+      "task_id": "xbound-orders-env",
+      "category": "cross-boundary",
+      "budget": 4000,
+      "confidence": "high",
+      "recall_sym": 0.8,
+      "precision_sym": 0.093,
+      "f1_sym": 0.1667,
+      "recall_file": 0.6667,
+      "precision_file": 0.1538,
+      "f1_file": 0.25,
+      "mrr": 0.25,
+      "tokens_used": 255,
+      "t_baseline": 639,
+      "compression_vs_baseline": 2.51,
+      "compression_vs_repo": 38.75,
+      "savings_vs_baseline_pct": 60.09,
+      "savings_vs_repo_pct": 97.42,
+      "pack_ms": 137.88,
+      "n_returned_symbols": 43,
+      "n_returned_files": 13,
+      "logger_in_tier_a": 0,
+      "logger_in_any_tier": 0,
+      "tier_counts": [
+        0,
+        4,
+        32
+      ]
+    }
+  ],
+  "metric_a_summary": {
+    "by_budget": {
+      "1000": {
+        "recall_sym": 0.9833,
+        "precision_sym": 0.0869,
+        "f1_sym": 0.1589,
+        "recall_file": 0.75,
+        "precision_file": 0.2279,
+        "f1_file": 0.3449,
+        "mrr": 0.3689
+      },
+      "2000": {
+        "recall_sym": 0.9833,
+        "precision_sym": 0.0869,
+        "f1_sym": 0.1589,
+        "recall_file": 0.75,
+        "precision_file": 0.2279,
+        "f1_file": 0.3449,
+        "mrr": 0.3689
+      },
+      "4000": {
+        "recall_sym": 0.9833,
+        "precision_sym": 0.0869,
+        "f1_sym": 0.1589,
+        "recall_file": 0.75,
+        "precision_file": 0.2279,
+        "f1_file": 0.3449,
+        "mrr": 0.3689
+      }
+    },
+    "by_category": {
+      "cross-boundary": {
+        "recall_sym": 0.8,
+        "precision_sym": 0.093,
+        "f1_sym": 0.1667,
+        "mrr": 0.25,
+        "compression_vs_baseline": 2.51
+      },
+      "exact": {
+        "recall_sym": 1.0,
+        "precision_sym": 0.0858,
+        "f1_sym": 0.1565,
+        "mrr": 0.625,
+        "compression_vs_baseline": 3.025
+      },
+      "multi-file": {
+        "recall_sym": 1.0,
+        "precision_sym": 0.0893,
+        "f1_sym": 0.1631,
+        "mrr": 0.2977,
+        "compression_vs_baseline": 6.19
+      },
+      "natural-language": {
+        "recall_sym": 1.0,
+        "precision_sym": 0.0793,
+        "f1_sym": 0.146,
+        "mrr": 0.2454,
+        "compression_vs_baseline": 3.9767
+      },
+      "refactor": {
+        "recall_sym": 1.0,
+        "precision_sym": 0.0917,
+        "f1_sym": 0.1681,
+        "mrr": 0.5,
+        "compression_vs_baseline": 4.965
+      }
+    },
+    "confidence_calibration": {
+      "high": {
+        "n": 27,
+        "mean_recall_sym": 0.9778
+      },
+      "medium": {
+        "n": 9,
+        "mean_recall_sym": 1.0
+      }
+    },
+    "logger_in_tier_a_total": 0,
+    "logger_in_any_tier_total": 6,
+    "total_runs": 36
+  },
+  "metric_b_summary": {
+    "tokens_used_by_budget": {
+      "1000": {
+        "mean": 320.0833,
+        "median": 325.5
+      },
+      "2000": {
+        "mean": 320.0833,
+        "median": 325.5
+      },
+      "4000": {
+        "mean": 320.0833,
+        "median": 325.5
+      }
+    },
+    "compression_vs_repo_by_budget": {
+      "1000": 31.7492,
+      "2000": 31.7492,
+      "4000": 31.7492
+    },
+    "compression_vs_baseline_by_budget": {
+      "1000": 4.5983,
+      "2000": 4.5983,
+      "4000": 4.5983
+    },
+    "savings_vs_baseline_pct_by_budget": {
+      "1000": 74.32,
+      "2000": 74.32,
+      "4000": 74.32
+    },
+    "pack_latency_ms": {
+      "mean": 164.93,
+      "median": 141.85,
+      "p95": 237.48,
+      "n": 36
+    },
+    "sync_clean_ms": {
+      "mean": 41.8,
+      "values": [
+        39.24,
+        41.31,
+        40.98,
+        43.58,
+        43.91
+      ]
+    },
+    "session_turns": [
+      {
+        "turn": 1,
+        "query": "add oat milk surcharge and update cart totals",
+        "session_id": "exp_session_1",
+        "budget_tokens": 2500,
+        "wall_ms_incl_sync": 324.05,
+        "confidence": "medium",
+        "tokens_used": 335,
+        "tier_counts": {
+          "a": 0,
+          "b": 10,
+          "c": 13
+        },
+        "unchanged_stubs": 0,
+        "modified_stubs": 0,
+        "omitted_count": 0,
+        "sync_summary": {
+          "changed": 0,
+          "deleted": 0,
+          "parsed": 0,
+          "files": []
+        },
+        "symbols_in_tier_a": []
+      },
+      {
+        "turn": 2,
+        "query": "add oat milk surcharge and update cart totals",
+        "session_id": "exp_session_1",
+        "budget_tokens": 2500,
+        "wall_ms_incl_sync": 363.13,
+        "confidence": "medium",
+        "tokens_used": 207,
+        "tier_counts": {
+          "a": 0,
+          "b": 10,
+          "c": 13
+        },
+        "unchanged_stubs": 23,
+        "modified_stubs": 0,
+        "omitted_count": 0,
+        "sync_summary": {
+          "changed": 0,
+          "deleted": 0,
+          "parsed": 0,
+          "files": []
+        },
+        "symbols_in_tier_a": []
+      },
+      {
+        "turn": 3,
+        "query": "add oat milk surcharge and update cart totals",
+        "session_id": "exp_session_1",
+        "budget_tokens": 2500,
+        "wall_ms_incl_sync": 534.59,
+        "confidence": "medium",
+        "tokens_used": 346,
+        "tier_counts": {
+          "a": 0,
+          "b": 11,
+          "c": 12
+        },
+        "unchanged_stubs": 16,
+        "modified_stubs": 7,
+        "omitted_count": 0,
+        "sync_summary": {
+          "changed": 6,
+          "deleted": 0,
+          "parsed": 6,
+          "files": [
+            "src/components/CartDrawer.tsx",
+            "src/components/MenuCard.tsx",
+            "src/config/constants.ts",
+            "src/styles/theme.css",
+            "src/utils/pricing.ts",
+            "tests/pricing.test.ts"
+          ]
+        },
+        "symbols_in_tier_a": []
+      }
+    ]
+  },
+  "metric_c_impact": {
+    "results": {
+      "formatPrice": {
+        "targets": [
+          "sym:src/utils/currency.ts::formatPrice"
+        ],
+        "reverse_callers": [
+          "sym:src/utils/currency.ts::<module> -> sym:src/utils/currency.ts::formatPrice [defines, explicit_ast]"
+        ],
+        "n_reverse_callers": 1,
+        "affected_tests": [
+          "file:tests/currency.test.ts",
+          "file:tests/menuFilter.test.ts",
+          "file:tests/pricing.test.ts",
+          "sym:tests/currency.test.ts::<module>",
+          "sym:tests/menuFilter.test.ts::<module>",
+          "sym:tests/pricing.test.ts::<module>"
+        ],
+        "linked_routes_tables_env": [
+          {
+            "id": "env:VITE_API_BASE_URL",
+            "node_type": "EnvVar",
+            "name": "VITE_API_BASE_URL"
+          },
+          {
+            "id": "env:VITE_DEMO_API_KEY",
+            "node_type": "EnvVar",
+            "name": "VITE_DEMO_API_KEY"
+          },
+          {
+            "id": "env:VITE_LOYALTY_ENABLED",
+            "node_type": "EnvVar",
+            "name": "VITE_LOYALTY_ENABLED"
+          },
+          {
+            "id": "env:VITE_STORE_CURRENCY",
+            "node_type": "EnvVar",
+            "name": "VITE_STORE_CURRENCY"
+          },
+          {
+            "id": "route:GET:/api/menu",
+            "node_type": "APIEndpoint",
+            "name": "GET /api/menu"
+          },
+          {
+            "id": "route:GET:/api/orders",
+            "node_type": "APIEndpoint",
+            "name": "GET /api/orders"
+          }
+        ],
+        "latency_ms": 49.07
+      },
+      "calculateTotals": {
+        "targets": [
+          "sym:src/utils/pricing.ts::calculateTotals"
+        ],
+        "reverse_callers": [
+          "sym:src/utils/pricing.ts::<module> -> sym:src/utils/pricing.ts::calculateTotals [defines, explicit_ast]"
+        ],
+        "n_reverse_callers": 1,
+        "affected_tests": [
+          "file:tests/currency.test.ts",
+          "file:tests/menuFilter.test.ts",
+          "file:tests/pricing.test.ts",
+          "sym:tests/currency.test.ts::<module>",
+          "sym:tests/menuFilter.test.ts::<module>",
+          "sym:tests/pricing.test.ts::<module>"
+        ],
+        "linked_routes_tables_env": [
+          {
+            "id": "env:VITE_API_BASE_URL",
+            "node_type": "EnvVar",
+            "name": "VITE_API_BASE_URL"
+          },
+          {
+            "id": "env:VITE_DEMO_API_KEY",
+            "node_type": "EnvVar",
+            "name": "VITE_DEMO_API_KEY"
+          },
+          {
+            "id": "env:VITE_LOYALTY_ENABLED",
+            "node_type": "EnvVar",
+            "name": "VITE_LOYALTY_ENABLED"
+          },
+          {
+            "id": "env:VITE_STORE_CURRENCY",
+            "node_type": "EnvVar",
+            "name": "VITE_STORE_CURRENCY"
+          },
+          {
+            "id": "route:GET:/api/menu",
+            "node_type": "APIEndpoint",
+            "name": "GET /api/menu"
+          },
+          {
+            "id": "route:GET:/api/orders",
+            "node_type": "APIEndpoint",
+            "name": "GET /api/orders"
+          }
+        ],
+        "latency_ms": 49.26
+      },
+      "OrderSummary": {
+        "targets": [
+          "sym:src/types/cart.ts::OrderSummary"
+        ],
+        "reverse_callers": [
+          "sym:src/types/cart.ts::<module> -> sym:src/types/cart.ts::OrderSummary [defines, explicit_ast]"
+        ],
+        "n_reverse_callers": 1,
+        "affected_tests": [
+          "file:tests/currency.test.ts",
+          "file:tests/menuFilter.test.ts",
+          "file:tests/pricing.test.ts",
+          "sym:tests/currency.test.ts::<module>",
+          "sym:tests/menuFilter.test.ts::<module>",
+          "sym:tests/pricing.test.ts::<module>"
+        ],
+        "linked_routes_tables_env": [
+          {
+            "id": "env:VITE_API_BASE_URL",
+            "node_type": "EnvVar",
+            "name": "VITE_API_BASE_URL"
+          },
+          {
+            "id": "env:VITE_DEMO_API_KEY",
+            "node_type": "EnvVar",
+            "name": "VITE_DEMO_API_KEY"
+          },
+          {
+            "id": "env:VITE_LOYALTY_ENABLED",
+            "node_type": "EnvVar",
+            "name": "VITE_LOYALTY_ENABLED"
+          },
+          {
+            "id": "env:VITE_STORE_CURRENCY",
+            "node_type": "EnvVar",
+            "name": "VITE_STORE_CURRENCY"
+          },
+          {
+            "id": "route:GET:/api/menu",
+            "node_type": "APIEndpoint",
+            "name": "GET /api/menu"
+          },
+          {
+            "id": "route:GET:/api/orders",
+            "node_type": "APIEndpoint",
+            "name": "GET /api/orders"
+          }
+        ],
+        "latency_ms": 49.22
+      }
+    },
+    "noise_audit": {
+      "note": "affected_tests and linked_routes_tables_env are populated from ALL nodes in the repo, not filtered to the target subgraph (known impact_radius limitation; core left unmodified per experiment constraints)",
+      "total_test_named_nodes": 6,
+      "total_virtual_nodes": 6
+    }
+  },
+  "metric_d_invariants": {
+    "budget_invariant": {
+      "pass": "25/25",
+      "checks": [
+        {
+          "query": "applyDiscount coupon percentage off calculation",
+          "budget": 500,
+          "tokens_used": 359,
+          "pass": true
+        },
+        {
+          "query": "useMenuFilter hook search category dietary",
+          "budget": 1000,
+          "tokens_used": 379,
+          "pass": true
+        },
+        {
+          "query": "how are milk and size surcharges calculated in item prices",
+          "budget": 2500,
+          "tokens_used": 302,
+          "pass": true
+        },
+        {
+          "query": "where is the API base URL configured and read from environme",
+          "budget": 4000,
+          "tokens_used": 265,
+          "pass": true
+        },
+        {
+          "query": "how does the cart drawer apply coupons and compute tax",
+          "budget": 500,
+          "tokens_used": 347,
+          "pass": true
+        },
+        {
+          "query": "fix expired coupon handling and show an error message in the",
+          "budget": 1000,
+          "tokens_used": 365,
+          "pass": true
+        },
+        {
+          "query": "add an oat milk surcharge to pricing and display it on the m",
+          "budget": 2500,
+          "tokens_used": 223,
+          "pass": true
+        },
+        {
+          "query": "add a free delivery threshold banner rule to the cart based ",
+          "budget": 4000,
+          "tokens_used": 397,
+          "pass": true
+        },
+        {
+          "query": "prevent adding out-of-stock items to the cart from the menu ",
+          "budget": 500,
+          "tokens_used": 327,
+          "pass": true
+        },
+        {
+          "query": "rename formatPrice and its rounding helper across pricing an",
+          "budget": 1000,
+          "tokens_used": 298,
+          "pass": true
+        },
+        {
+          "query": "change the OrderSummary type signature to add a delivery fee",
+          "budget": 2500,
+          "tokens_used": 324,
+          "pass": true
+        },
+        {
+          "query": "which module calls the /api/orders endpoint and reads VITE_A",
+          "budget": 4000,
+          "tokens_used": 255,
+          "pass": true
+        },
+        {
+          "query": "espresso latte cold brew menu items data",
+          "budget": 500,
+          "tokens_used": 290,
+          "pass": true
+        },
+        {
+          "query": "cart drawer slide out coupon input",
+          "budget": 1000,
+          "tokens_used": 383,
+          "pass": true
+        },
+        {
+          "query": "how does the hero banner show the api base url",
+          "budget": 2500,
+          "tokens_used": 320,
+          "pass": true
+        },
+        {
+          "query": "useCart provider context state management",
+          "budget": 4000,
+          "tokens_used": 414,
+          "pass": true
+        },
+        {
+          "query": "tax rate sales tax calculation constants",
+          "budget": 500,
+          "tokens_used": 228,
+          "pass": true
+        },
+        {
+          "query": "menu search filter chips dietary tags vegan",
+          "budget": 1000,
+          "tokens_used": 276,
+          "pass": true
+        },
+        {
+          "query": "place order checkout receipt confirmation",
+          "budget": 2500,
+          "tokens_used": 337,
+          "pass": true
+        },
+        {
+          "query": "size multiplier small medium large price",
+          "budget": 4000,
+          "tokens_used": 353,
+          "pass": true
+        },
+        {
+          "query": "log warn error debug logger scope",
+          "budget": 500,
+          "tokens_used": 433,
+          "pass": true
+        },
+        {
+          "query": "cart item quantity update remove line",
+          "budget": 1000,
+          "tokens_used": 334,
+          "pass": true
+        },
+        {
+          "query": "croissant almond muffin pastry stock",
+          "budget": 2500,
+          "tokens_used": 0,
+          "pass": true
+        },
+        {
+          "query": "fetch menu mock api endpoint response",
+          "budget": 4000,
+          "tokens_used": 231,
+          "pass": true
+        },
+        {
+          "query": "react strict mode root render entry",
+          "budget": 500,
+          "tokens_used": 0,
+          "pass": true
+        }
+      ]
+    },
+    "secret_hygiene": {
+      "secret": "(dummy) VITE_DEMO_API_KEY value",
+      "db_byte_hits": 0,
+      "secret_in_pack_output": false,
+      "secret_in_expand_grep_output": false,
+      "env_var_names_indexed": [
+        "VITE_API_BASE_URL",
+        "VITE_DEMO_API_KEY",
+        "VITE_LOYALTY_ENABLED",
+        "VITE_STORE_CURRENCY"
+      ]
+    },
+    "sync_accuracy": {
+      "add_detected": true,
+      "delete_detected": false,
+      "add_sync_changed": 1,
+      "del_sync_deleted": 0
+    },
+    "parse_status_counts": {
+      "ok": 25,
+      "skipped": 5
+    }
+  }
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "turn": 1,
+    "query": "add oat milk surcharge and update cart totals",
+    "session_id": "exp_session_1",
+    "budget_tokens": 2500,
+    "wall_ms_incl_sync": 324.05,
+    "confidence": "medium",
+    "tokens_used": 335,
+    "tier_counts": {
+      "a": 0,
+      "b": 10,
+      "c": 13
+    },
+    "unchanged_stubs": 0,
+    "modified_stubs": 0,
+    "omitted_count": 0,
+    "sync_summary": {
+      "changed": 0,
+      "deleted": 0,
+      "parsed": 0,
+      "files": []
+    },
+    "symbols_in_tier_a": []
+  },
+  {
+    "turn": 2,
+    "query": "add oat milk surcharge and update cart totals",
+    "session_id": "exp_session_1",
+    "budget_tokens": 2500,
+    "wall_ms_incl_sync": 363.13,
+    "confidence": "medium",
+    "tokens_used": 207,
+    "tier_counts": {
+      "a": 0,
+      "b": 10,
+      "c": 13
+    },
+    "unchanged_stubs": 23,
+    "modified_stubs": 0,
+    "omitted_count": 0,
+    "sync_summary": {
+      "changed": 0,
+      "deleted": 0,
+      "parsed": 0,
+      "files": []
+    },
+    "symbols_in_tier_a": []
+  },
+  {
+    "turn": 3,
+    "query": "add oat milk surcharge and update cart totals",
+    "session_id": "exp_session_1",
+    "budget_tokens": 2500,
+    "wall_ms_incl_sync": 534.59,
+    "confidence": "medium",
+    "tokens_used": 346,
+    "tier_counts": {
+      "a": 0,
+      "b": 11,
+      "c": 12
+    },
+    "unchanged_stubs": 16,
+    "modified_stubs": 7,
+    "omitted_count": 0,
+    "sync_summary": {
+      "changed": 6,
+      "deleted": 0,
+      "parsed": 6,
+      "files": [
+        "src/components/CartDrawer.tsx",
+        "src/components/MenuCard.tsx",
+        "src/config/constants.ts",
+        "src/styles/theme.css",
+        "src/utils/pricing.ts",
+        "tests/pricing.test.ts"
+      ]
+    },
+    "symbols_in_tier_a": []
+  }
+]

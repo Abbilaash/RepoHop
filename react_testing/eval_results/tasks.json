@@ -1,0 +1,133 @@
+[
+  {
+    "id": "exact-applydiscount",
+    "category": "exact",
+    "query": "applyDiscount coupon percentage off calculation",
+    "gold_symbols": [
+      "sym:src/utils/pricing.ts::applyDiscount",
+      "sym:src/utils/pricing.ts::findCoupon"
+    ],
+    "baseline_files": ["src/utils/pricing.ts", "tests/pricing.test.ts"]
+  },
+  {
+    "id": "exact-usemenufilter",
+    "category": "exact",
+    "query": "useMenuFilter hook search category dietary",
+    "gold_symbols": [
+      "sym:src/hooks/useMenuFilter.ts::useMenuFilter",
+      "sym:src/hooks/useMenuFilter.ts::filterMenuItems"
+    ],
+    "baseline_files": ["src/hooks/useMenuFilter.ts", "src/components/MenuFilterBar.tsx"]
+  },
+  {
+    "id": "nl-surcharges",
+    "category": "natural-language",
+    "query": "how are milk and size surcharges calculated in item prices",
+    "gold_symbols": [
+      "sym:src/utils/pricing.ts::calculateItemPrice",
+      "sym:src/components/MenuCard.tsx::MenuCard"
+    ],
+    "baseline_files": ["src/utils/pricing.ts", "src/components/MenuCard.tsx", "src/utils/currency.ts"]
+  },
+  {
+    "id": "nl-api-base-url",
+    "category": "natural-language",
+    "query": "where is the API base URL configured and read from environment",
+    "gold_symbols": [
+      "sym:src/config/constants.ts::readEnv",
+      "env:VITE_API_BASE_URL"
+    ],
+    "baseline_files": ["src/config/constants.ts", ".env.example", "src/App.tsx"]
+  },
+  {
+    "id": "nl-cart-coupon-tax",
+    "category": "natural-language",
+    "query": "how does the cart drawer apply coupons and compute tax",
+    "gold_symbols": [
+      "sym:src/components/CartDrawer.tsx::CartDrawer",
+      "sym:src/utils/pricing.ts::calculateTotals",
+      "sym:src/utils/pricing.ts::applyDiscount"
+    ],
+    "baseline_files": ["src/components/CartDrawer.tsx", "src/utils/pricing.ts", "src/config/constants.ts"]
+  },
+  {
+    "id": "multi-expired-coupon",
+    "category": "multi-file",
+    "query": "fix expired coupon handling and show an error message in the cart drawer",
+    "gold_symbols": [
+      "sym:src/components/CartDrawer.tsx::CartDrawer",
+      "sym:src/components/CartDrawer.tsx::handleApplyCoupon",
+      "sym:src/utils/pricing.ts::applyDiscount",
+      "sym:src/utils/pricing.ts::findCoupon"
+    ],
+    "baseline_files": ["src/components/CartDrawer.tsx", "src/utils/pricing.ts", "tests/pricing.test.ts"]
+  },
+  {
+    "id": "multi-oat-milk",
+    "category": "multi-file",
+    "query": "add an oat milk surcharge to pricing and display it on the menu card",
+    "gold_symbols": [
+      "sym:src/utils/pricing.ts::calculateItemPrice",
+      "sym:src/components/MenuCard.tsx::MenuCard",
+      "sym:src/components/MenuCard.tsx::handleAdd"
+    ],
+    "baseline_files": ["src/utils/pricing.ts", "src/components/MenuCard.tsx", "tests/pricing.test.ts", "src/types/menu.ts"]
+  },
+  {
+    "id": "multi-free-delivery",
+    "category": "multi-file",
+    "query": "add a free delivery threshold banner rule to the cart based on order subtotal",
+    "gold_symbols": [
+      "sym:src/components/CartDrawer.tsx::CartDrawer",
+      "sym:src/utils/pricing.ts::calculateTotals"
+    ],
+    "baseline_files": ["src/components/CartDrawer.tsx", "src/config/constants.ts", "src/utils/pricing.ts"]
+  },
+  {
+    "id": "multi-out-of-stock",
+    "category": "multi-file",
+    "query": "prevent adding out-of-stock items to the cart from the menu card and cart context",
+    "gold_symbols": [
+      "sym:src/context/CartContext.tsx::addItem",
+      "sym:src/components/MenuCard.tsx::MenuCard",
+      "sym:src/components/MenuCard.tsx::handleAdd"
+    ],
+    "baseline_files": ["src/context/CartContext.tsx", "src/components/MenuCard.tsx", "src/types/menu.ts"]
+  },
+  {
+    "id": "refactor-formatprice",
+    "category": "refactor",
+    "query": "rename formatPrice and its rounding helper across pricing and UI components",
+    "gold_symbols": [
+      "sym:src/utils/currency.ts::formatPrice",
+      "sym:src/utils/currency.ts::roundCents",
+      "sym:src/components/MenuCard.tsx::MenuCard",
+      "sym:src/components/CartDrawer.tsx::CartDrawer"
+    ],
+    "baseline_files": ["src/utils/currency.ts", "src/components/MenuCard.tsx", "src/components/CartDrawer.tsx", "tests/currency.test.ts"]
+  },
+  {
+    "id": "refactor-ordersummary",
+    "category": "refactor",
+    "query": "change the OrderSummary type signature to add a delivery fee field",
+    "gold_symbols": [
+      "sym:src/types/cart.ts::OrderSummary",
+      "sym:src/utils/pricing.ts::calculateTotals",
+      "sym:src/components/CheckoutModal.tsx::CheckoutModal"
+    ],
+    "baseline_files": ["src/types/cart.ts", "src/utils/pricing.ts", "src/components/CheckoutModal.tsx"]
+  },
+  {
+    "id": "xbound-orders-env",
+    "category": "cross-boundary",
+    "query": "which module calls the /api/orders endpoint and reads VITE_API_BASE_URL",
+    "gold_symbols": [
+      "sym:src/api/ordersApi.ts::submitOrder",
+      "sym:src/api/ordersApi.ts::fetchMenu",
+      "route:GET:/api/orders",
+      "env:VITE_API_BASE_URL",
+      "sym:src/config/constants.ts::readEnv"
+    ],
+    "baseline_files": ["src/api/ordersApi.ts", "src/config/constants.ts", ".env.example"]
+  }
+]
